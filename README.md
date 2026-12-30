@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Mourad Haddad
 
-<!--
-**mouradnft/mouradnft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cyber Defense & Digital Forensics graduate based in the Seattle area, with an educational background in Cloud Computing.
 
-Here are some ideas to get you started:
+I'm focused on defensive cybersecurity, security operations, network analysis and digital forensics. I enjoy building hands-on security labs and investigating real-world security scenarios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Cybersecurity:** Network security, incident response fundamentals, malware analysis
+- **Digital Forensics:** Windows live response, evidence collection, FTK
+- **Networking:** Wireshark, Nmap, TCP/IP, VLANs
+- **Systems:** Windows Server, Active Directory, Linux, VMware
+- **Scripting:** Python and PowerShell fundamentals
+
+## Featured Projects
+
+- [Wireshark Network Investigation](https://github.com/mouradnft/wireshark-network-investigation)
+- [Windows Failed Login Detection](https://github.com/mouradnft/windows-failed-login-detection)
+
+## Career Interests
+
+SOC Analyst | Cybersecurity Analyst | Digital Forensics Technician | IT Support
+
+## Languages
+
+English, French and Arabic
